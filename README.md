@@ -1,6 +1,6 @@
 # Privacy Policy – GG Screen Text OCR
 
-Last updated: December 28, 2026 · Publisher: BLazes · [Türkçe](#gizlilik-politikası)
+Last updated: January 1, 2027 · Publisher: BLazes · [Türkçe](#gizlilik-politikası)
 
 **Your screen, pictures, files and texts never leave your computer.** GG Screen Text OCR has no account, no ads and no analytics. Text, QR codes and barcodes are read on your computer; no picture is sent anywhere.
 
@@ -15,7 +15,7 @@ Last updated: December 28, 2026 · Publisher: BLazes · [Türkçe](#gizlilik-pol
 - **History** of what was read (text only, no pictures), encrypted by Windows for your user. You can turn it off or delete it in the app.
 - **Your settings** (language, options, shortcut, window place), in your Windows user folder.
 - **A text you edited**, only when the app is updated while it is open, so that it comes back afterwards. It is encrypted and deleted when read.
-- **The count of today's free pages and files.** A small copy stays in the computer's shared program data folder even after you remove the app, so that installing again does not start a new day.
+- **Small records the app needs to work**, such as those for the free daily limits. Some may remain after the app is removed.
 - **Files you save** are written only where you choose.
 
 ## When the app uses the internet
@@ -36,7 +36,7 @@ Questions: [gokhangokce8207@gmail.com](mailto:gokhangokce8207@gmail.com)
 
 # Gizlilik Politikası
 
-Son güncelleme: 28 Aralık 2026 · Yayıncı: BLazes
+Son güncelleme: 1 Ocak 2027 · Yayıncı: BLazes
 
 **Ekranınız, resimleriniz, dosyalarınız ve metinleriniz bilgisayarınızdan çıkmaz.** GG Screen Text OCR'da hesap, reklam ve kullanım takibi yoktur. Yazı, karekod ve barkodlar bilgisayarınızda okunur; hiçbir resim bir yere gönderilmez.
 
@@ -51,7 +51,7 @@ Son güncelleme: 28 Aralık 2026 · Yayıncı: BLazes
 - Okunanların **geçmişi** (yalnız metin, resim yok), Windows tarafından sizin kullanıcınız için şifrelenmiş olarak. Uygulamadan kapatabilir veya silebilirsiniz.
 - **Ayarlarınız** (dil, seçenekler, kısayol, pencere yeri), Windows kullanıcı klasörünüzde.
 - **Elle düzelttiğiniz metin**, yalnız uygulama açıkken güncellenirse, sonrasında geri gelsin diye. Şifrelidir ve okununca silinir.
-- **Bugünkü ücretsiz sayfa ve dosya sayısı.** Küçük bir kopyası, yeniden kurmak yeni bir gün başlatmasın diye, program kaldırılsa da bilgisayarın ortak program verisi klasöründe kalır.
+- Uygulamanın çalışması için gereken **küçük kayıtlar**, örneğin ücretsiz günlük sınırlarla ilgili olanlar. Bazıları uygulama kaldırıldıktan sonra da kalabilir.
 - **Kaydettiğiniz dosyalar** yalnız seçtiğiniz yere yazılır.
 
 ## Uygulama interneti ne zaman kullanır
